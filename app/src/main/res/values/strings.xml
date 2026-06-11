@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">LibraryApp</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_create">Create</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_delete">Delete</string>
+
+    <string name="desc_book_spine">Book spine click to view details</string>
+    <string name="desc_home_icon">Home Screen</string>
+    <string name="desc_create_icon">Add New Book</string>
+    <string name="desc_reports_icon">View Reading Reports</string>
+    <string name="desc_delete_icon">Remove a Book</string>
+
+    <string name="title_label">Title:</string>
+    <string name="author_label">Author:</string>
+    <string name="placeholder_book_title">Book Title</string>
+
+    <string name="title_activity_create">Add a New Book</string>
+    <string name="hint_book_title">Enter Book Title</string>
+    <string name="hint_book_author">Enter Author Name</string>
+    <string name="hint_book_genre">Enter Genre (e.g. Fantasy)</string>
+    <string name="btn_add_to_shelf">Add to Shelf</string>
+
+    <string name="title_activity_reports">Reading Insights &amp; Reports</string>
+    <string name="label_total_books">Total Books Read: 0</string>
+    <string name="label_fave_genre">Favorite Genre: N/A</string>
+    <string name="btn_back_library">Back To Library</string>
+
+    <string name="title_activity_delete">Remove a Book</string>
+    <string name="btn_delete_selection">Delete Selection</string>
+    <string name="author_format">by %1$s</string>
+    <string name="genre_format">Genre: %1$s</string>
+</resources>
